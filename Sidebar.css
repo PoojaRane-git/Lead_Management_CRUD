@@ -1,0 +1,36 @@
+.sidebar-container {
+  background-color: #2c3e50;
+  width: 160px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.sidebar-btn {
+  background: #34495e;
+  color: #ecf0f1;
+  border: none;
+  padding: 6px 10px; 
+  font-size: 12px;   
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.sidebar-btn:hover {
+  background: #415b76;
+}
+
+/* Tiny Icon Formatting matrix */
+.sidebar-icon {
+  font-size: 10px;
+  display: inline-block;
+  opacity: 0.8;
+}
